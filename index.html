@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>SALAH ENTERPRISES — Trusted Home Appliances Repair in Hapur</title>
+    <meta name="description"
+        content="SALAH ENTERPRISES — AC, Fridge, RO, Geyser, Washing Machine repair in Hapur. Call 8273460395 | 9917274045" />
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* ===== Hamburger CSS ===== */
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            gap: 5px;
+        }
+
+        .hamburger .bar {
+            width: 25px;
+            height: 3px;
+            background-color: #333;
+            border-radius: 2px;
+        }
+
+        /* Mobile Responsive */
+        @media screen and (max-width: 768px) {
+            .hamburger {
+                display: flex;
+            }
+
+            .main-nav {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 70px;
+                right: 0;
+                background-color: #fff;
+                width: 200px;
+                padding: 10px;
+                box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+                z-index: 1000;
+            }
+
+            .main-nav.active {
+                display: flex;
+            }
+
+            .main-nav a {
+                margin: 10px 0;
+                padding: 5px 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header / Navbar -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand">
+                <div class="logo">SE</div>
+                <div class="brand-text">
+                    <div class="brand-title">SALAH ENTERPRISES</div>
+                    <div class="brand-sub">Home Appliances Service — Hapur</div>
+                </div>
+            </div>
+
+            <!-- Hamburger Icon -->
+            <div class="hamburger" id="hamburger">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+
+            <!-- Navigation Menu -->
+            <nav class="main-nav" id="nav-menu">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-inner">
+            <div class="hero-left">
+                <h1>Trusted Home Appliances Repair in Hapur</h1>
+                <p class="lead">AC · Fridge · RO · Geyser · Washing Machine</p>
+                <div class="hero-cta">
+                    <a class="btn btn-primary" href="tel:+918273460395">📞 Call 8273460395</a>
+                    <a class="btn btn-secondary" href="contact.html">Book a Service</a>
+                </div>
+                <ul class="hero-features">
+                    <li>✅ Experienced Technicians</li>
+                    <li>✅ Genuine Parts</li>
+                    <li>✅ Visiting Charge valid 30 days</li>
+                </ul>
+            </div>
+            <div class="hero-card">
+                <div class="card">
+                    <div class="card-title">Service Hotline</div>
+                    <div class="card-phone">8273460395</div>
+                    <div class="card-alt">Alt: 9917274045</div>
+                    <div class="card-services">AC · Fridge · RO · Geyser · Washing Machine</div>
+                    <a class="btn btn-primary block" href="contact.html">Book a Visit</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services preview -->
+    <section class="section services-preview">
+        <div class="container">
+            <h2>Our Services</h2>
+            <p class="muted">Fast on-site repair & maintenance across Hapur</p>
+            <div class="cards">
+                <article class="service">
+                    <img src="images/service-ac.jpg" alt="AC Repair">
+                    <h3>AC Repair</h3>
+                    <p>.Visiting Charge ₹199 (valid 30 days)</p>
+                    <a class="btn btn-outline" href="services.html#ac">Book Now</a>
+                </article>
+                <article class="service">
+                    <img src="images/service-fridge.jpg" alt="Fridge Repair">
+                    <h3>Fridge Repair</h3>
+                    <p>Visiting Charge ₹199 (valid 30 days)</p>
+                    <a class="btn btn-outline" href="services.html#fridge">Book Now</a>
+                </article>
+                <article class="service">
+                    <img src="images/service-ro.jpg" alt="RO Service">
+                    <h3>RO Service</h3>
+                    <p>.Visiting Charge ₹199 (valid 30 days)</p>
+                    <a class="btn btn-outline" href="services.html#ro">Book Now</a>
+                </article>
+                <article class="service">
+                    <img src="images/service-wm.jpg" alt="Washing Machine Repair">
+                    <h3>Washing Machine Repair</h3>
+                    <p>.Visiting Charge ₹199 (valid 30 days)</p>
+                    <a class="btn btn-outline" href="services.html#washing">Book Now</a>
+                </article>
+                <article class="service">
+                    <img src="images/service-geyser.jpg" alt="Geyser Repair">
+                    <h3>Geyser Repair</h3>
+                    <p>.Visiting Charge ₹199 (valid 30 days)</p>
+                    <a class="btn btn-outline" href="services.html#geyser">Book Now</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick CTA -->
+    <section class="section cta">
+        <div class="container cta-inner">
+            <div>
+                <h2>Need quick service?</h2>
+                <p class="muted">Call now or request a callback — we'll reach you and confirm time.</p>
+            </div>
+            <div>
+                <a class="btn btn-primary" href="tel:+918273460395">📞 Call 8273460395</a>
+                <a class="btn btn-secondary" href="contact.html">Request Callback</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div>📍 Bulandshahr Road, Samiyah Garden ke samne, Hapur</div>
+            <div>📞 8273460395 | 9917274045</div>
+            <div>infsalah@outlook.com</div>
+            <div>© 2025 SALAH ENTERPRISES</div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp fixed -->
+    <a class="whatsapp" id="wa"
+        href="https://wa.me/918273460395?text=Hello%20Salah%20Enterprises,%20I%20want%20to%20book%20a%20service"
+        target="_blank" rel="noopener">💬</a>
+
+    <!-- JS -->
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+    </script>
+</body>
+
+</html>
